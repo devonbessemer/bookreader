@@ -1,0 +1,15 @@
+# Build outputs
+obj/
+bin/
+
+# Book files
+books/
+
+# Runtime data
+logs/
+cache/
+
+# User-specific files
+*.user
+.vs/
+.DS_Store
